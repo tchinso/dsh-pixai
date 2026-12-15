@@ -1,0 +1,30 @@
+{
+  "name": "dsh-pixai",
+  "version": "0.1.0",
+  "description": "Generate images on PixAI through a user-controlled browser in DeepSeek Harness",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "pixai"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tchinso/dsh-pixai.git"
+  },
+  "license": "GPL-2.0-only",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
