@@ -1,7 +1,7 @@
 {
   "name": "dsh-pixai",
-  "version": "0.1.0",
-  "description": "Generate images on PixAI through a user-controlled browser in DeepSeek Harness",
+  "version": "0.1.1",
+  "description": "Generate images on PixAI through a user-controlled browser in DeepSeek Harness, including paced batches, library retrieval and manifest/gallery delivery",
   "type": "module",
   "main": "./index.js",
   "exports": {
